@@ -2,6 +2,9 @@
 [![Github Action](https://github.com/BatchLabs/Batch-Android-google-analytics-dispatcher/workflows/Android%20CI/badge.svg)](https://github.com/BatchLabs/Batch-Android-google-analytics-dispatcher/actions?query=workflow%3A%22Android+CI%22)
 [![SonarCloud Coverage](https://sonarcloud.io/api/project_badges/measure?project=BatchLabs_Batch-Android-google-analytics-dispatcher&metric=coverage)](https://sonarcloud.io/dashboard?id=BatchLabs_Batch-Android-google-analytics-dispatcher)
 
+> [!WARNING]
+> This dispatcher is deprecated: Google Analytics (Universal Analytics) was sunset. Use the [Firebase dispatcher](https://github.com/BatchLabs/Batch-Android-firebase-dispatcher) instead.
+
 Batch.com Android Google Analytics Dispatcher
 ==================
 
